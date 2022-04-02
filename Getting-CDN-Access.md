@@ -20,9 +20,10 @@ Click `Generate new token`
 
 You may be asked to enter your password for security reasons. On the next page, select a name for the token (the name doesn't matter). And an expiry date. Github will warn you if you don't set the token to expire, but if you *do* set it to expire you will need to go through these steps again once the token's expire date has passed. It's up to you what to decide what to time length to use here. 
 
-Leave all the permissions at the default, this is the lowest level of privilege you can give the token and it's just fine our our needs. 
+Leave all the permissions at the default, except for the ones shown in this image. Wabbajack will need these permissions to see and update your `modlist.json` on your behalf.
 
-![Step5](https://user-images.githubusercontent.com/654621/161365713-357e0ee0-d3c4-4e20-a614-8281f54bd7bc.png)
+![Step10](https://user-images.githubusercontent.com/654621/161394552-61c02f18-6622-47b9-8d98-0955dfbf8c42.png)
+
 
 Now click "Generate Token"
 
