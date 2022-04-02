@@ -33,4 +33,35 @@ On the final page, click the icon to copy the token to the clipboard. It is reco
 ![Step7](https://user-images.githubusercontent.com/654621/161365754-11491cb8-06e5-493e-a23d-e891688716e7.png)
 
 
+## Installing the token
+
+Now go to `c:\Users\<your user name>\AppData\Local\Wabbajack` and create a text file called `author-api-key.txt`
+
+![Step8](https://user-images.githubusercontent.com/654621/161365868-b66b646e-28cb-4178-a55c-d7f97260e02e.png)
+
+Open the file, paste your token into it, save the file, and exit your text editor
+
+## Using the CDN
+
+Having this file in your `Wabbajack` folder will enable the CDN upload service. So open Wabbajack and click the `Settings` button, you should see a panel named `File Uploader`:
+
+![Step9](https://user-images.githubusercontent.com/654621/161365931-ef977ad2-2b53-462b-b70e-562cf7de1eb4.png)
+
+Click `Select` to select a file to upload, and `Upload` to upload it. After a successful upload you will be able to see your files at [https://build.wabbajack.org/authored_files](https://build.wabbajack.org/authored_files)
+
+Clicking the `Manage Files` button will take you to a screen that will allow you to see your files and delete any file you no longer need. Space is limited on the CDN, so please delete any files you no longer need, but feel free to upload generated LOD files, .wabbajack files or whatever else you need. 
+
+## Using CDN files
+After you have uploaded a file, you can get a link to it from the [authored files page](https://build.wabbajack.org/authored_files). **Note:** do not use the slow links on that page, these links are used for troubleshooting and when users cannot otherwise download a file. They are quite heavy on the server so please use main file link. Right-click on the file link on that page, then click `copy link`. 
+
+After you have a link to a file, go to your Mod Organizer 2 folder, and edit the `.meta` file for the file you uploaded. You need only this text in the `.meta` for Wabbajack to be able to source from it:
+
+```ini
+[General]
+directURL=<link you copied goes here>
+```
+
+## Final Notes
+
+Wabbajack staff reserve the right to delete troll files or files including illegal content. We also reserve the right to ban GitHub accounts that repeatedly violated these limitations. We will try to contact you first, and will assume that such problems arise from ignorance rather than malice.  If you have questions about any of these feel free to ask on our official [Discord](https://discord.gg/wabbajack).
 
