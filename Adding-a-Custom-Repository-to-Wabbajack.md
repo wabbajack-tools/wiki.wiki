@@ -51,7 +51,7 @@ Now fill out all the various fields for your modlist, you can use this text as a
       "NumberOfInstalledFiles": 1311,
       "SizeOfInstalledFiles": 336453775
     },
-    "version": "1.0",
+    "version": "1.0"
   }
 ]
 
@@ -92,4 +92,20 @@ On the next page, click "Create Pull Request"
 
 Probably best at this point to put a link to the Pull Request you just created in the [Wabbajack Discord](https://discord.gg/wabbajack) but otherwise we'll probably see it soon and take a look. One the PR is merged, your modlist should show up in the Wabbajack UI.
 
+
+### Common Errors 
+
+When uploading a new list to your repository, there are several errors that you may encounter.
+
+#### You do not have access to this list
+If you get this error, chances are the list's definition does not include your *Github username* in the list of maintainers. Remember to prefix your username with `github/` so if your username is `JohnDoe` then the maintainer list should have an entry of `"github/JohnDoe"`.
+
+#### Namespaced list required
+Lists names provided in the UI should be namespaced with the repo name. The format in of the `machineURL` entry in Wabbajack is `<repo>/<list-name>`. So if you have a repo named `JohnsLists` and your list that you are updating is `JohnsSkyrimMakeover` then the machineURL field in WJ's compiler UI should be set to `JohnsLists/JohnsSkyrimMakeover`. 
+
+#### 404 Error when updating a `wj-featured/` list
+The repo `wj-featured` is managed by the wabbajack team, you'll need to request membership to the WJ modlist team group, or just go and make your own repo. 
+
+#### 404 errors when uploading lists
+You probably forgot to set the permissions on your Github Personal access token, verify that's all setup correctly as per [these instructions](https://github.com/wabbajack-tools/wiki/wiki/Getting-CDN-Access)
 
