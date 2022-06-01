@@ -10,3 +10,12 @@ No mods through Wabbajack should ever be paywalled. Free logins to patreon that 
 
 ### Skyrim should auto-downgrade
 If your list uses Skyrim 1.5.97, it should expect the user to have a unmodified copy of Skyrim. To avoid confusion we will not accept any list that requires the user to downgrade manually. Wabbajack has built-in facilities to auto downgrade via the "Stock Game Folder" take advantage of this.
+
+### Modlists must have "Open Permissions"
+Your modlist must allow other users to fork, modify and re-upload your modlist as per the Wabbajack [License](https://github.com/wabbajack-tools/wabbajack/blob/main/LICENSE.txt). This does *not* mean that you have to support such modifications, and the forking user should rename the list.
+
+### If you fork a list, you must not advertise via their name unless given permission to do so
+If you fork "Bill's Skyrim" you cannot name your list "Better Bill's Skyrim". Make your own name, make your own community, unless you ask the original author permission first
+
+### Do *not* opt-in to Donation Points on the nexus for files that are not generic to modding
+If a file you put on the Nexus is only usable by Wabbajack (patches, auto-generated files, .wabbajack files, etc.) Do not opt-in to donation points on these files. This is at the request of the Nexus. Collections on Nexus Mods do not get donation points, we should play by the same rules. If a mod is generally useful to modders at large, feel free to opt-in.
