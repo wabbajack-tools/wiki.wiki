@@ -1,3 +1,8 @@
+#
+
+This is a guide for how you can make your own custom repository for making your Mod Lists show up on the Wabbajack in app gallery as unofficial Mod Lists.  
+This guide requires you to have already completed [[Getting-CDN-Access]].
+
 ## Create a Github Repository
 
 To start with, log into your Github Account and create a new repository by clicking the `+` next to your avatar:
@@ -57,8 +62,9 @@ Now fill out all the various fields for your modlist, you can use this text as a
 
 ```
 
-### Notes on the metadata above:
-* Download Metadata - The contents of `download_metadata` can be found in the `.wabbajack.meta.json` file that's created by Wabbajack after you create compile your list. 
+**Notes on the metadata above:**
+
+* Download Metadata - The contents of `download_metadata` can be found in the `.wabbajack.meta.json` file that's created by Wabbajack after you create compile your list.
 * MachineURL - no strings, punctuation or special characters allowed (except underscore `_`). This name must be unique to this repository
 * `image_contains_title` - set to `true` if your gallery image contains the modlist title
 * `force_down` - something broken in your list? Set this to true to disable it in the UI
@@ -68,13 +74,13 @@ Once you're satisfied, with the contents of the metadata, click `Commit new file
 
 ![Step5](https://user-images.githubusercontent.com/654621/161399933-2012365b-0891-45f3-a21d-14a72dca1247.png)
 
-### Adding your repository
+## Adding your repository
 
 Now you need to add your repository to the Wabbajack master repository list. View your `modlists.json` file in GitHub, and right-click on the `Raw` button and select `Copy Link`
 
 ![Step6](https://user-images.githubusercontent.com/654621/161399961-bc0cdb28-74d8-4c69-8cb0-11863083bee1.png)
 
-Now navigate to this file: https://github.com/wabbajack-tools/mod-lists/blob/master/repositories.json and select the `Edit` button
+Now navigate to this file: <https://github.com/wabbajack-tools/mod-lists/blob/master/repositories.json> and select the `Edit` button
 
 ![Step8](https://user-images.githubusercontent.com/654621/161399990-d3d1a66a-ac50-4a6d-9af5-4420eaea4cc3.png)
 
@@ -92,20 +98,22 @@ On the next page, click "Create Pull Request"
 
 Probably best at this point to put a link to the Pull Request you just created in the [Wabbajack Discord](https://discord.gg/wabbajack) but otherwise we'll probably see it soon and take a look. One the PR is merged, your modlist should show up in the Wabbajack UI.
 
-
-### Common Errors 
+## Common Errors
 
 When uploading a new list to your repository, there are several errors that you may encounter.
 
-#### You do not have access to this list
+### You do not have access to this list
+
 If you get this error, chances are the list's definition does not include your *Github username* in the list of maintainers. Remember to prefix your username with `github/` so if your username is `JohnDoe` then the maintainer list should have an entry of `"github/JohnDoe"`.
 
-#### Namespaced list required
-Lists names provided in the UI should be namespaced with the repo name. The format in of the `machineURL` entry in Wabbajack is `<repo>/<list-name>`. So if you have a repo named `JohnsLists` and your list that you are updating is `JohnsSkyrimMakeover` then the machineURL field in WJ's compiler UI should be set to `JohnsLists/JohnsSkyrimMakeover`. 
+### Namespaced list required
 
-#### 404 Error when updating a `wj-featured/` list
-The repo `wj-featured` is managed by the wabbajack team, you'll need to request membership to the WJ modlist team group, or just go and make your own repo. 
+Lists names provided in the UI should be namespaced with the repo name. The format in of the `machineURL` entry in Wabbajack is `<repo>/<list-name>`. So if you have a repo named `JohnsLists` and your list that you are updating is `JohnsSkyrimMakeover` then the machineURL field in WJ's compiler UI should be set to `JohnsLists/JohnsSkyrimMakeover`.
 
-#### 404 errors when uploading lists
+### 404 Error when updating a `wj-featured/` list
+
+The repo `wj-featured` is managed by the wabbajack team, you'll need to request membership to the WJ modlist team group, or just go and make your own repo.
+
+### 404 errors when uploading lists
+
 You probably forgot to set the permissions on your Github Personal access token, verify that's all setup correctly as per [these instructions](https://github.com/wabbajack-tools/wiki/wiki/Getting-CDN-Access)
-
