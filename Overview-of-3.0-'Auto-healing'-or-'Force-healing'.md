@@ -1,5 +1,4 @@
-#
-
+<!-- markdownlint-disable MD041 -->
 In the past with the Nexus deleting files every day, we saw a need
 for rapid fully automatic healing for Wabbajack lists. This code was
 brittle, quite complex, and hard to debug. However, these days with

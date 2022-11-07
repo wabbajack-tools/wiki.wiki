@@ -1,5 +1,4 @@
-#
-
+<!-- markdownlint-disable MD041 -->
 ## Hashing Algorithms
 
 Wabbajack uses a programming concept known as "content hashing". File hashing is a rather common computer programming concept in which a file is reduced to a set of bytes of a set length. There are many different ways to hash a file, and they very in performance and what is known as the "collision chance". The "collision chance" is the likeliness that two files will hash to the same hash code even though the contents of those files are different. In Wabbajack we want to avoid hash collision as much as possible, as two different files hashing to the same code would be catastrophic.
