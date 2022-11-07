@@ -1,29 +1,30 @@
-# Wabbajack Wiki
+<!-- markdownlint-disable MD041 -->
+[[Home]]
 
 ## User Documentation
 
 ### General Information
 
-- [[Supported-Games-and-Mod-Managers]]
-- [[Installing-a-Modlist]]
+- [[1. Supported Games and Mod Managers]]
+- [[2. Installing a Modlist]]
 
 ## Modlist Developer Documentation
 
 ### Making a Modlist
 
-- [[Requirements]]
-- [[Pre-Compilation]]
-- [[Meta-Files]]
-- [[Keeping-The-Game-Folder-Clean]]
-- [[Native-Game-Installer---(Installers-not-using-MO2)]]
-- [[Compilation]]
-- [[Post-Compilation]]
+- [[3. Requirements]]
+- [[4. Pre-Compilation]]
+- [[5. Meta Files]]
+- [[6. Keeping the Game Folder clean]]
+- [[7. Native-Game-Installer - (Installers not using MO2)]]
+- [[8. Compilation]]
+- [[9. Post-Compilation]]
 
 ### Wabbajack CDN & Gallery
 
-- [[Getting-CDN-Access]]
-- [[Adding-a-Custom-Repository-to-Wabbajack]]
-- [[Criteria-for-'Featured-Mod-List'-status]]
+- [[10. Getting CDN Access]]
+- [[11. Adding a Custom Repository to Wabbajack]]
+- [[12. Criteria for 'Featured Mod List' status]]
 
 ## Technical Notes
 
