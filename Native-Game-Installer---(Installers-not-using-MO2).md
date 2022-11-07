@@ -19,3 +19,9 @@ In the root of the modlist folder, create a file called "ListName.compiler_setti
 }
 
 ```
+
+## Build your setup
+
+Now you can go ahead and build your setup how you need and want it.
+
+## Opening Wabbajack to Compile the List
