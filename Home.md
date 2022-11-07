@@ -1,5 +1,4 @@
-# Wabbajack Wiki
-
+<!-- markdownlint-disable MD041 -->
 ## User Documentation
 
 ### General Information

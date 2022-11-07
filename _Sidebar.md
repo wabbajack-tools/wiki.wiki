@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD041 -->
-[[Home]]
+# [[Home]]
 
 ## User Documentation
 
