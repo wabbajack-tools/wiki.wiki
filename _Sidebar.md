@@ -1,6 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-# [[Home]]
-
 ## User Documentation
 
 ### General Information
