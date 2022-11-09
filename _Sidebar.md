@@ -5,20 +5,20 @@
 
 ### General Information
 
-- [[1. Supported Games and Mod Managers]]
-- [[2. Installing a Modlist]]
+- [[01. Supported Games and Mod Managers]]
+- [[02. Installing a Modlist]]
 
 ## Modlist Developer Documentation
 
 ### Making a Modlist
 
-- [[3. Requirements]]
-- [[4. Pre-Compilation]]
-- [[5. Meta Files]]
-- [[6. Keeping the Game Folder clean]]
-- [[7. Native-Game-Installer - (Installers not using MO2)]]
-- [[8. Compilation]]
-- [[9. Post-Compilation]]
+- [[03. Requirements]]
+- [[04. Pre-Compilation]]
+- [[05. Meta Files]]
+- [[06. Keeping the Game Folder clean]]
+- [[07. Native-Game-Installer - (Installers not using MO2)]]
+- [[08. Compilation]]
+- [[09. Post-Compilation]]
 
 ### Wabbajack CDN & Gallery
 
