@@ -1,39 +1,39 @@
 <!-- markdownlint-disable MD041 -->
-### User Documentation
+## User Documentation
 
-#### General Information
+### General Information
 
-##### [[01. Supported Games and Mod Managers]]
+[[01. Supported Games and Mod Managers]]
 
-##### [[02. Installing a Modlist]]
+[[02. Installing a Modlist]]
 
-### Modlist Developer Documentation
+## Modlist Developer Documentation
 
-#### Making a Modlist
+### Making a Modlist
 
-##### [[03. Introduction]]
+[[03. Introduction]]
 
-##### [[04. Pre-Compilation]]
+[[04. Pre-Compilation]]
 
-##### [[05. Meta Files]]
+[[05. Meta Files]]
 
-##### [[06. Keeping the Game Folder clean]]
+[[06. Keeping the Game Folder clean]]
 
-##### [[07. Native-Game-Installer - (Installers not using MO2)]]
+[[07. Native-Game-Installer - (Installers not using MO2)]]
 
-##### [[08. Compilation]]
+[[08. Compilation]]
 
-##### [[09. Post-Compilation]]
+[[09. Post-Compilation]]
 
-#### Wabbajack CDN & Gallery
+### Wabbajack CDN & Gallery
 
-##### [[10. Getting CDN Access]]
+[[10. Getting CDN Access]]
 
-##### [[11. Adding a Custom Repository to Wabbajack]]
+[[11. Adding a Custom Repository to Wabbajack]]
 
-##### [[12. Criteria for 'Featured Mod List' status]]
+[[12. Criteria for 'Featured Mod List' status]]
 
-### Technical Notes
+## Technical Notes
 
 [[Overview-of-3.0-'Auto-healing'-or-'Force-healing']]
 
