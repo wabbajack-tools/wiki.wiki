@@ -1,5 +1,3 @@
-# Social Links
-
 - [wabbajack.org](https://www.wabbajack.org) The official Wabbajack website.
 - [wiki.wabbajack.org](https://wiki.wabbajack.org/) The official Wabbajack documentation, wiki & FAQ
 - [Discord](https://discord.gg/wabbajack) The official Wabbajack discord for instructions, Modlists, support or friendly chatting with fellow modders. Or if you find something unclear in this wiki and need some clarification.
