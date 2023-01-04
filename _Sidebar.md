@@ -1,1 +1,0 @@
-Page moved to the new wiki and can be found [here](https://wiki.wabbajack.org/modlist_author_documentation/Native-Game-Installer%20-%20(Installers%20not%20using%20MO2).html).
