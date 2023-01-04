@@ -1,1 +1,1 @@
-Page moved to the new wiki and can be found [here](https://wiki.wabbajack.org).
+The wiki moved to the new wiki and can be found [here](https://wiki.wabbajack.org).
